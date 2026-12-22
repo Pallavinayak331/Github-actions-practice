@@ -1,4 +1,4 @@
-# This is simple python app code
+# This is a simple python app code
 # flask app
 from flask import Flask
 
